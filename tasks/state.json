@@ -1,0 +1,15 @@
+{
+  "wave": 1,
+  "change": [],
+  "task": "BLOCKED ON OWNER — price shape and payment rail (DECISIONS #6, #7). No launch proceeds without a price.",
+  "blocked": true,
+  "next": [
+    "OWNER — rule DECISIONS #6 (one-time store price vs subscription band) and #7 (App Store vs Stripe vs invite codes)",
+    "STUDENT (breakdex-flutter) — fold breakdex-app-store-launch into add-web-first-release-and-monetization, or archive it with a dated ruling",
+    "STUDENT (breakdex-flutter) — reconcile web-mirror/src/app/pricing/page.tsx to the ruled price; the Stripe link is a placeholder and cannot ship"
+  ],
+  "parked": [
+    "The $-as-a-type language idea — rejected in DECISIONS #1, kept as a record not a backlog item"
+  ],
+  "updated": "2026-07-30T21:40+08:00"
+}
