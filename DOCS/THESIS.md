@@ -55,19 +55,26 @@ disagree within a week.
 | The decision record for pricing shape | Every implementation spec |
 | Nothing executable | The launch program and its ledger |
 
-## Standing contradictions
+## The one standing contradiction
 
-Recorded, not resolved. Each blocks the launch until the owner rules.
+The product has three prices and two payment rails on record:
 
-1. **Price shape.** `web-mirror/src/app/pricing/page.tsx` (untracked WIP) reads
-   `$10 /month` and opens a Stripe checkout link.
-   `add-web-first-release-and-monetization` rules a $4.20–$9.99 band; the
-   owner's later position was "label price to appstore, we might not even need
-   Stripe". Three prices, two payment rails, one product.
-2. **Duplicate umbrella.** `breakdex-flutter/openspec/changes/breakdex-app-store-launch`
-   (untracked) restates App Store readiness, data integrity, and monetization
-   that `add-web-first-release-and-monetization` already covers. Breakdex's own
-   convention is "extend existing changes over new umbrellas".
+- `add-web-first-release-and-monetization` rules a $4.20–$9.99 band on a
+  web-first rail with invite-code entitlements (2026-07-08).
+- The owner's later position is a store label price, "we might not even need
+  Stripe" (2026-07-30).
+- A `$10 /month` Stripe page was drafted at `web-mirror/src/app/pricing/` and
+  deleted before commit. It is not on disk and not in history.
+
+Nothing ships until one price and one rail win. That is DECISIONS #6 and #7,
+and both are the owner's.
+
+### Already closed in breakdex — do not re-file
+
+`breakdex-app-store-launch` carries a `.triage` verdict dated 2026-07-30:
+PARKED, proposal-only, invalid by template, its halves already owned by
+`add-media-manager` and `add-web-first-release-and-monetization`. The duplicate
+umbrella was caught and parked by breakdex's own process, not by this repo.
 
 ## Open questions — owner's call, one-way doors
 

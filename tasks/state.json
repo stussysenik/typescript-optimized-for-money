@@ -5,8 +5,7 @@
   "blocked": true,
   "next": [
     "OWNER — rule DECISIONS #6 (one-time store price vs subscription band) and #7 (App Store vs Stripe vs invite codes)",
-    "STUDENT (breakdex-flutter) — fold breakdex-app-store-launch into add-web-first-release-and-monetization, or archive it with a dated ruling",
-    "STUDENT (breakdex-flutter) — reconcile web-mirror/src/app/pricing/page.tsx to the ruled price; the Stripe link is a placeholder and cannot ship"
+    "TEACHER (breakdex-flutter) — once #6 and #7 are ruled, amend add-web-first-release-and-monetization to the ruled price and rail; it is the single owner of launch"
   ],
   "parked": [
     "The $-as-a-type language idea — rejected in DECISIONS #1, kept as a record not a backlog item"
